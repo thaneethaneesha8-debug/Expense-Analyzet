@@ -1,0 +1,8 @@
+,Bills,Education,Entertainment,Food,Healthcare,Shopping,Transport
+Bills,12,0,0,0,0,0,0
+Education,0,0,0,8,0,13,0
+Entertainment,0,0,0,0,0,0,17
+Food,0,0,0,14,0,1,0
+Healthcare,0,0,0,24,0,0,0
+Shopping,0,0,0,10,0,10,0
+Transport,0,0,0,12,0,0,11

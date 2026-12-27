@@ -1,0 +1,2 @@
+total_transactions,training_records,testing_records,number_of_categories,accuracy
+500,368,132,7,0.3560606060606061
